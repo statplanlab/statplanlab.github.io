@@ -1,0 +1,14 @@
+# Keep private artifacts out of commits
+node_modules/
+*.log
+.env
+.env.*
+07_Auditorias/
+13_Respaldos/
+QA_Navegador/
+validation/evidence/
+Excel_08_*/
+*.zip
+.Rhistory
+.RData
+.Rproj.user/

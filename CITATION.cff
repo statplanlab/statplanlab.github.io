@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: StatPlanLab
+type: software
+authors:
+  - family-names: "Martínez Matamala"
+    given-names: Carlos
+version: 0.1.0
+abstract: "Bilingual statistical planning and sampling software with local browser computation. MIT applies to original source code only; see LICENSE_SCOPE.txt for other materials."
+keywords:
+  - statistical power
+  - sample size
+  - sampling
+  - effect size
+  - epidemiology

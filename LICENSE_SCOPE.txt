@@ -1,0 +1,5 @@
+# Distribution scope / Alcance de distribucion
+MIT applies to original source code only. Confirmed original documentation and synthetic fixtures may be distributed with this version. No separate open-license grant over those files is implied.
+Logo and icon are included by the author's declaration solely as StatPlanLab identity; MIT does not apply to them.
+Third-party evidence and private audits are excluded.
+This is a local pre-release staging tree; publication is not authorized by this script.
