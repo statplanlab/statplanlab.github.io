@@ -20,3 +20,10 @@ Results are limited to evaluated cases; no universal validation, accessibility c
 
 ## Citation
 See [CITATION.cff](CITATION.cff). A DOI and public release date will be added only after verified registration.
+
+
+## Citation / Citación
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25511973.svg)](https://doi.org/10.5281/zenodo.25511973)
+
+Version 0.1.0: [10.5281/zenodo.25511974](https://doi.org/10.5281/zenodo.25511974).
