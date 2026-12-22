@@ -27,3 +27,9 @@ See [CITATION.cff](CITATION.cff). The version DOI is listed below.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25511973.svg)](https://doi.org/10.5281/zenodo.25511973)
 
 Version 0.1.0: [10.5281/zenodo.25511974](https://doi.org/10.5281/zenodo.25511974).
+
+<!-- CMM-SWH-v0.1.0 -->
+## Software Heritage
+[![Software Heritage](https://archive.softwareheritage.org/badge/swh:1:rev:656ba68c23ee22cfe274ac1c334e56a6c1f81279/)](https://archive.softwareheritage.org/swh:1:rev:656ba68c23ee22cfe274ac1c334e56a6c1f81279)
+Preserved source revision: version 0.1.0.
+<!-- /CMM-SWH-v0.1.0 -->
