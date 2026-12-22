@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it."
-title: StatPlanLab
+title: "StatPlanLab: Statistical Planning Laboratory"
 type: software
 authors:
   - family-names: "Martínez Matamala"

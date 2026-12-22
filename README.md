@@ -6,7 +6,7 @@ Experimental bilingual software. Computation and sampling-frame processing take 
 
 ## Getting started / Inicio
 - Extract the complete project and run `scripts/Visor_Local_StatPlanLab.R` using RStudio (Node.js 20+ required).
-- Intended organization site: https://statplanlab.github.io/ (not yet verified or published). Configure the independent organization repository to publish the `docs/` directory.
+- Public web application: https://statplanlab.github.io/.
 - No remote service is required for computation. External methodological links are optional.
 
 ## Documentation / Documentación
@@ -19,7 +19,7 @@ MIT applies to original source code only; logo, visual identity, documentation a
 Results are limited to evaluated cases; no universal validation, accessibility certification or medical recommendations.
 
 ## Citation
-See [CITATION.cff](CITATION.cff). A DOI and public release date will be added only after verified registration.
+See [CITATION.cff](CITATION.cff). The version DOI is listed below.
 
 
 ## Citation / Citación

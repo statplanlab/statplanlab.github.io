@@ -82,3 +82,5 @@ button.brand{background:transparent;border:0;padding:0;text-align:left;color:whi
 button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,.report-grid textarea:focus-visible,.method-guide summary:focus-visible,#content:focus-visible{outline:3px solid #132f4d;outline-offset:3px;box-shadow:0 0 0 2px #fff}
 aside button:focus-visible,aside a:focus-visible{outline-color:#fff;box-shadow:none}
 
+
+.citation-reference{padding-left:1.5em;text-indent:-1.5em;overflow-wrap:anywhere}.citation-panel .btn{background:#176a9d;color:#fff;text-decoration:none}.citation-panel .btn:hover{background:#10547e;color:#fff}
